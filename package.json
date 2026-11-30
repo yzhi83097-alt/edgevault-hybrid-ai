@@ -1,0 +1,26 @@
+{
+  "name": "edgevault-hybrid-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "EdgeVault: Privacy-first contract and invoice auditor powered by Firebase AI Logic Hybrid Inference (On-Device Gemini Nano + Cloud Gemini fallback).",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "firebase": "^13.4.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vitest": "^3.0.0"
+  }
+}
