@@ -55,7 +55,7 @@ export function App() {
   const [docText, setDocText] = useState(SAMPLE_DOCUMENTS[0].content);
   const [selectedSampleId, setSelectedSampleId] = useState(SAMPLE_DOCUMENTS[0].id);
   const [mode, setMode] = useState<InferenceMode>(InferenceMode.PREFER_ON_DEVICE);
-  const [cloudModel, setCloudModel] = useState('gemini-2.5-flash');
+  const [cloudModel, setCloudModel] = useState('gemini-3.8-flash');
   const [deviceStatus, setDeviceStatus] = useState<OnDeviceStatus>('unavailable');
   const [showConfig, setShowConfig] = useState(false);
   const [config, setConfig] = useState<FirebaseConfigInput>(() => {

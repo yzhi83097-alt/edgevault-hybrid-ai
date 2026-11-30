@@ -276,7 +276,7 @@ ${sanitized}`;
   const model = getGenerativeModel(ai, {
     mode: params.mode,
     inCloudParams: {
-      model: params.cloudModel || 'gemini-2.5-flash',
+      model: params.cloudModel || 'gemini-3.8-flash',
       generationConfig: {
         temperature: 0.2,
         responseMimeType: 'application/json',
